@@ -46,7 +46,7 @@ Contains the URLs of the main Facebook pages or profiles to be scanned for recen
 
 Example content:
 ```
-https://www.facebook.com/LaPrensaEc
+https://www.facebook.com/profile_or_page_public
 ```
 
 #### `fuentes_fb.txt`
@@ -54,7 +54,7 @@ Contains the URLs of the specific Facebook posts to extract. This file can be fi
 
 Example content:
 ```
-https://www.facebook.com/LaPrensaEc/posts/pfbid02...
+https://www.facebook.com/profile_or_page_public/posts/pfbid02...
 ```
 
 ---
@@ -73,5 +73,5 @@ streamlit run app/dashboard.py
    - **1a. Extract Instagram:** Reads `fuentes_ig.txt` and injects comments into the database tagged `IG`.
    - **1b. Search FB Posts:** Scans `fuentes_fb_perfiles.txt`, detects posts with comments, and saves the URLs to `fuentes_fb.txt`.
    - **1c. Extract Facebook:** Reads `fuentes_fb.txt` and injects comments into the database tagged `FB`.
-2. **Analyze with Ollama:** Runs sentiment and PDOT classification using the local LLM.
+2. **Analyze with Ollama:** Runs sentiment and PDOT classification using the local LLM.d
 3. **Generate Metrics:** Updates the matrix and metrics for decision-making on the dashboard.
