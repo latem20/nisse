@@ -1,80 +1,77 @@
-# 📊 Nisse - Monitor de Sentimiento
+# 📊 Nisse - Sentiment Monitor
 
-Sistema local y enfocado en la privacidad para el monitoreo de conversación pública en redes sociales (Instagram y Facebook), los perfiles se procesan como hashes y son de anonimización -SHA-256- para username y la base de datos -social_listening.db- es SQLite nativa en texto plano. 
+A local, privacy-focused system for monitoring public conversation on social media (Instagram and Facebook). Profiles are processed as anonymized hashes — **SHA-256** for usernames — and the database (`social_listening.db`) is native plain-text **SQLite**.
 
-La privacidad se maneja mediante anonimización de identidades y procesamiento 100% local.
+Privacy is handled through identity anonymization and 100% local processing.
 
-El pipeline realiza scraping de comentarios, procesa los textos mediante un modelo **Llama 3.1** local vía **Ollama** para categorizar sentimientos, emociones y ejes temáticos del PDOT, y despliega los resultados en un dashboard interactivo en **Streamlit** enfocado en segmentación macro para pauta (*Dark Posts*).
+The pipeline scrapes comments, processes the text through a local **Llama 3.1** model via **Ollama** to categorize sentiments, emotions, and PDOT thematic axes, and displays the results in an interactive **Streamlit** dashboard focused on macro-segmentation for targeted advertising (*Dark Posts*).
 
 ---
 
-## 🛠️ Requisitos Previos
+## 🛠️ Prerequisites
 
 * **Python 3.10+**
-* **Ollama** instalado localmente con el modelo Llama 3.1 cargado (`ollama run llama3.1`).
-* Cuenta y API Token en **Apify**.
+* **Ollama** installed locally with the Llama 3.1 model loaded (`ollama run llama3.1`).
+* An **Apify** account and API token.
 
 ---
 
-## ⚙️ Archivos de Configuración Local
+## ⚙️ Local Configuration Files
 
-Por razones de seguridad y privacidad, las bases de datos, credenciales y archivos de fuentes de extracción **no están incluidos en este repositorio** y deben crearse manualmente en la raíz del proyecto antes de ejecutar las automatizaciones. Los datos sensibles (credenciales y bases de datos locales) se almacenan **cifrados**.
+For security and privacy reasons, databases, credentials, and source-extraction files **are not included in this repository** and must be created manually in the project root before running the automations.
 
-### 1. Variables de Entorno (`.env`)
+### 1. Environment Variables (`.env`)
 
-Crea un archivo llamado `.env` en la raíz del proyecto con la siguiente estructura:
+Create a file named `.env` in the project root with the following structure:
 
 ```env
-APIFY_TOKEN=tu_apify_token_aqui
+APIFY_TOKEN=your_apify_token_here
 ```
 
-### 2. Archivos de Fuentes (`.txt`)
+### 2. Source Files (`.txt`)
 
-Crea los siguientes archivos de texto en la raíz del proyecto para definir qué páginas y publicaciones monitorear:
+Create the following text files in the project root to define which pages and posts to monitor:
 
 #### `fuentes_ig.txt`
-Contiene las URLs directas de las publicaciones de Instagram de las cuales se extraerán comentarios.
+Contains the direct URLs of the Instagram posts from which comments will be extracted.
 
-Ejemplo de contenido:
+Example content:
 ```
 https://www.instagram.com/p/C_EXAMPLE1/
 https://www.instagram.com/p/C_EXAMPLE2/
 ```
 
 #### `fuentes_fb_perfiles.txt`
-Contiene las URLs de las páginas o perfiles principales de Facebook que se explorarán para detectar publicaciones recientes con interacción.
+Contains the URLs of the main Facebook pages or profiles to be scanned for recent posts with engagement.
 
-Ejemplo de contenido:
+Example content:
 ```
 https://www.facebook.com/LaPrensaEc
 ```
 
 #### `fuentes_fb.txt`
-Contiene las URLs de las publicaciones específicas de Facebook a extraer. Este archivo se puede llenar manualmente o se genera/actualiza automáticamente al ejecutar la búsqueda de publicaciones desde el sistema.
+Contains the URLs of the specific Facebook posts to extract. This file can be filled in manually or is automatically generated/updated when running the post search from the system.
 
-Ejemplo de contenido:
+Example content:
 ```
 https://www.facebook.com/LaPrensaEc/posts/pfbid02...
 ```
 
 ---
 
-## 🚀 Flujo de Ejecución
+## 🚀 Execution Flow
 
-### Iniciar el Dashboard
+### Launch the Dashboard
 
 ```powershell
 streamlit run app/dashboard.py
 ```
 
-### Flujo de Trabajo desde el Dashboard
+### Workflow from the Dashboard
 
-1. **Extracción de datos**
-   - **1a. Extraer Instagram:** Lee `fuentes_ig.txt` e inyecta comentarios en la base de datos con etiqueta `IG`.
-   - **1b. Buscar Posts FB:** Revisa `fuentes_fb_perfiles.txt`, detecta publicaciones con comentarios y guarda las URLs en `fuentes_fb.txt`.
-   - **1c. Extraer Facebook:** Lee `fuentes_fb.txt` e inyecta comentarios en la base de datos con etiqueta `FB`.
-2. **Analizar con Ollama:** Ejecuta la clasificación de sentimiento y PDOT usando el LLM local.
-3. **Generar Métricas:** Actualiza la matriz y las métricas para la toma de decisiones en el panel.
-
-
-
+1. **Data extraction**
+   - **1a. Extract Instagram:** Reads `fuentes_ig.txt` and injects comments into the database tagged `IG`.
+   - **1b. Search FB Posts:** Scans `fuentes_fb_perfiles.txt`, detects posts with comments, and saves the URLs to `fuentes_fb.txt`.
+   - **1c. Extract Facebook:** Reads `fuentes_fb.txt` and injects comments into the database tagged `FB`.
+2. **Analyze with Ollama:** Runs sentiment and PDOT classification using the local LLM.
+3. **Generate Metrics:** Updates the matrix and metrics for decision-making on the dashboard.
