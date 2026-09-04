@@ -1,0 +1,80 @@
+﻿id,timestamp,username,text,sentiment,emotion,pdot_category,specific_topic,ubicacion
+18094293524430347,2026-08-27T20:27:29.000Z,c6767a45ea418b193bf525de87406196b174106eb1cdf6cad45d2b39df59ecb8,😮😮,REQUIERE_TRADUCCION,Apatía,Ninguna,Sin tema específico,General
+17956982678997582,2026-08-27T03:48:50.000Z,d1180090981eec3e0fb5f53f554476762344bafa830afb0fc31cd3ddf0a2929f,Total apoyo,Positivo,Aprobación,Ninguna,Apoyo general,General
+17904682275518121,2026-08-27T03:11:24.000Z,2abe8b9b8c2685f102c6c935bda20231125ba0fd8ba4ac428018112ffc9188ed,Total apoyo al Doctor Stalin Aldaz,Positivo,Aprobación,Político Institucional,Apoyo al doctor,General
+18138471829592224,2026-08-27T00:47:05.000Z,a8ad7c98590161feaef77d4819328f4156ed1f91e602379fd4142e0dcbf9d2e9,La mejor opción para Riobamba,Positivo,Aprobación,Ninguna,Opción para Riobamba,General
+18408399511082800,2026-08-27T16:44:55.000Z,5f92f5c383e576d33c7774e4ccdf13c8882e580479048e312c8eea2aedeccd5a,Alausi Avanza con Bryan Leon,Positivo,Aprobación,Político Institucional,Avanza Alausi,General
+17990370923843234,2026-08-27T16:15:56.000Z,a96d03051000993abb38b9b9ea8afb786e5c82146dfe8a750a2994eab43ad1a1,Éxitos Bryan León 💙💛,Positivo,Aprobación,Ninguna,,General
+18032123645832670,2026-08-27T16:07:45.000Z,c2d6c9d4fdd42b4cf52e95d02b205c2fcacd0ae2014b680b155645c2800eb830,Éxitos Bryan León! Alausi Avanza,Positivo,Aprobación,Político Institucional,Bryan León Alausi,General
+17901020601563212,2026-08-27T16:03:07.000Z,12a2995200ef3d82c587bc3da3cb7e1fc73294674f1629e3bd9e4c3dbdc67e2f,León! 👏,Positivo,Aprobación,Ninguna,,General
+18122589223798320,2026-08-27T14:51:51.000Z,66a6f72a49c156c387bcb2ae017ae53db11a799e5eb1daef5afa0ea4165e23dc,A quién le importa la salud cuando tu espectativa de vida es de 38 años,Negativo,Estrés,Político Institucional,Expectativa de vida,General
+18126042193684137,2026-08-27T12:29:16.000Z,4bb9f824408c029629c3f85fc2da2d97cf8a06754aac1140b5b0c88c8d765691,Cuál saqueo. Están tratando de recuperar lo q pueden.,Negativo,Evidencia Enojo,Ninguna,Saqueo,General
+18097311464057026,2026-08-27T12:22:38.000Z,70bdef558e32a31395128bf583f227ebde5fab12e56e1d39951c1479df3263fc,Indignante? ¿Quieren que las dejen ahí hasta que venga el dueño a buscarla?,Negativo,Enojo,Político Institucional,Dejado de basura,General
+18478704892104343,2026-08-27T00:20:34.000Z,8f66aa71fa497dda32ba155fcefe6689b14e92b56794a4ae7f9b87f6fea4b89e,"Y eso es lo indignante? Mas feo ese basurero tan horrible, al menos recuperar un % de ahi",Negativo,Enojo,Económico,Basurero abandonado,General
+18483182740105098,2026-08-26T23:38:13.000Z,8f66aa71fa497dda32ba155fcefe6689b14e92b56794a4ae7f9b87f6fea4b89e,"Y eso es lo indignante? Mas feo ese basurero tan horrible, al menos recuperar un % de ahi",Negativo,Enojo,Biofísico,Basurero,General
+18114274841088958,2026-08-26T22:03:06.000Z,25bfc8ee1a51b8ae74a85e708aca7df3908aa772ee90333c37a841b6d11af4ec,"Bueno después de lo sucedido no creo que aparezcan los dueños del cilindro para reclamarlo, porque cómo podrían comprobar que es su cilindro?",Negativo,Evidencia de Duda,Ninguna,Cilindro Extraño,General
+18103838426218181,2026-08-26T18:08:44.000Z,91359ab75b92ad14580ac1e2c4f95fd50c2e32a50c2709de7d839b0d9ce24666,Porque la india no limpian ese río 😢😢😢,Negativo,Enojo,Económico,Limpieza río,General
+17933466372123241,2026-08-26T17:08:13.000Z,4dac1573c35cea92032e509a153ca804287e7a1297197e1497fea985f4e3819e,😢😢😢😢😢,Negativo,Dolor,Ninguna,Problema general,General
+17956967096996847,2026-08-26T16:53:07.000Z,2d3e2eb3f4be81fb1160abfe24b808878c563472aa9517bf72bf204a622057fd,Es normal que hayan personas que se aprovechen en este tipo de catástrofes naturales. Y hasta peor: secuestros de infantes. 😕,Negativo,Evidente enojo,Biofísico,catástrofes naturales,General
+18113152328515820,2026-08-27T04:14:22.000Z,04fe45e5e8578bcf8aaeb465db92ed90970b2be13bbe13c4085971dece08dafa,❤️💙🖤🤍🔥🍯🍫⚽,REQUIERE_TRADUCCION,Felicidad,Ninguna,Reacciones,General
+18138490438593443,2026-08-27T08:20:26.000Z,a9230ae976a468ce24ffaafee66cd1177d57cb05805a98353b2c3a2d06ff691b,😂QUE dijo a estas 2 mujeres es fácil robar. Al parecer nunca había escuchado que no hay nada más peligroso que  una mujer con un cuchillo en las manos. Ojalá haya aprendido la lección,Negativo,Aprobación,Social,Mujeres y Violencia,General
+18116357713947461,2026-08-26T16:17:05.000Z,a33622f78428c3e83a4db15b878c021033e3cfaa81b90bd121fa4ffdf50d719b,Mañana que vuelva a por los dedos,REQUIERE_TRADUCCION,Dolor,Ninguna,Pérdida dedos,General
+18113170427283452,2026-08-26T00:22:53.000Z,1b95aa1ff88d97f524af2ba18b61a0111c704b0a79f9350c3453dee357654a09,Esos cuchillos de carnicería que si tienen filo del bueno,Positivo,Aprobación,Económico,Cuchillos de buena calidad,General
+18149019556477265,2026-08-26T00:05:45.000Z,3558b9fd28655e84e496663676a38bd258b3a77919e80a3cf5581c94e6be4a18,Le dejó huellas digitales y ADN de muestra,Negativo,Enojo,Político Institucional,Seguridad,General
+18098620949022659,2026-08-26T00:01:52.000Z,fb627fc5cf1338e1f965cfd592a895b8f36801bd2a5b6c5183e75f503dd3eec9,Excelente,Positivo,Aprobación,Ninguna,Opinión general,General
+18110198642517197,2026-08-26T00:00:46.000Z,b7f5ef1c5dec0f93b28b26fa008d47fbdafb6e6bd4ddada7b70546222faf95d8,De inmediato a la basura para que no se los puedan insertar de nuevo,Negativo,Enojo,Asentamientos Humanos,Basura,General
+18025281185894941,2026-08-25T23:47:31.000Z,cd423af7ba77422580a67d3335be6b5021b47073336c078cb8f3991f2d64f95e,Lástima que no voló su cabeza,Negativo,Eñojo,Político Institucional,No se menciona,General
+18109985021024871,2026-08-25T23:42:56.000Z,a4c99d079eb943f74e94874d9f4154a2a78e5bc90de9c996b8a20e22e7b23adb,Son heroínas,Positivo,Aprobación,Ninguna,Heroínas,General
+18114197287948219,2026-08-25T23:32:39.000Z,6b8da9786ed7afc95e19e8b83466f194dab662881ba7f96ef067178d27676114,👏👏👏👏👏👏👏🔥,Positivo,Aprobación,Ninguna,,General
+18108257102114923,2026-08-25T23:31:18.000Z,5fd009cb562f56f0f656335d54031b7d50ea250364348f0ade68e5bafb049f58,No entiendo xq le ponen presunto? Es claro que entro con todas las intenciones de robar,Negativo,Enojo,Político Institucional,Procesos de justicia,General
+18350855665169342,2026-08-25T23:19:23.000Z,d8475c10590bbf26bc1145f3ca3f35b14f90f885ddd0f0ea39d849061f8e5cd3,Como que presunto@delincuente qué onda,Negativo,Enojo,Político Institucional,Corrupción política,General
+17980483344066410,2026-08-25T23:10:27.000Z,7bdfa054f6826eda0de46460dafb65287187d0aab1052080d4d52d28d9db5032,Los dedos jajaja,Neutral,Alegria,Ninguna,Sin especificar,General
+17902823751481571,2026-08-25T23:02:21.000Z,5421589c1a50257612fea9b5dd1dbc92c1930f5fcfcfdfd75f606cd09e19992d,Qué bueno la verdad,Positivo,Aprobación,Ninguna,Aprobación general,General
+18350840209173560,2026-08-21T07:13:04.000Z,42ddb72e306c7bf212518fa3e9196153f37163c266d4bac2736552ceb33bc16a,😍,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION,Ninguna,REQUIERE_TRADUCCION,General
+18078101156681213,2026-08-21T07:13:03.000Z,42ddb72e306c7bf212518fa3e9196153f37163c266d4bac2736552ceb33bc16a,😍,REQUIERE_TRADUCCION,Felicidad,Ninguna,,General
+18192818989375664,2026-08-21T01:28:07.000Z,7d68b6f7c6a778b61a43f3cf966dc0192f21ad8514a6f28f3f5fb7d50d6f612e,"Por que ponen este video de Colombia, reportado pa cerrar esta cuenta",Negativo,Esfuerzo,Ninguna,Cierre de cuentas,General
+18089299166263852,2026-08-21T01:22:42.000Z,c9903bfd6c0b5ecdd01d7b188270d6de66e0266950c087ea506423a20f90ce1d,Eso no fue en Ayacucho. El video muestra el colapso de un edificio con Droguería Salufarma enn Pereira Colombia 🇨🇴,Negativo,Miedo,Biofísico,Colapso edificio,General
+18089137457241479,2026-08-21T00:54:38.000Z,61e79025f2d4a7caaed6a19bffec7f46627b58fdf5aeb20ddab319ee062ede36,Abuela🗣️,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION,Ninguna,,General
+18100217312255510,2026-08-20T21:58:36.000Z,1658677630f7b9bb487d13e0bc04f4dc37cd7d886c9baa22cd6149bea22de806,Dios mío 😢,Negativo,Efecto de la tristeza,Ninguna,,General
+17902607031502068,2026-08-20T21:58:27.000Z,7f245f9977291ee4ad9cb2c274aa1017005826f67c3ccb40d188bfafafbe6278,Lilia is on a vacation far away 🎶,Neutral,Apatía,Ninguna,Vacaciones lejanas,General
+18099022391525395,2026-08-26T04:34:21.000Z,cb1a008335dc7cfa44e03861e605355baaf20b11df1c2710587739a8de61c91a,😂🤣😂🤣😂🤣😂🤣😂🤣,Neutral,Risa,Ninguna,Sin tema específico,General
+18072686537441927,2026-08-25T19:10:26.000Z,61c2953acb53c30ff09ba71ca8534d58dd3313d1097d11f9ab13ef9995092258,"Será que yo soy muy loca, o la gente no ve el peligro",Negativo,Evaluación,Ninguna,Peligro percibido,General
+17905202082534669,2026-08-25T15:54:33.000Z,db27d2debe29783dbbb8728f58abb7bd6089f9f1d2a59766af5eb4988a13127a,Que peligro 😂 éso no joda.,Negativo,Enojo,Ninguna,No aplica,General
+17989768061840752,2026-08-26T17:06:52.000Z,361c17ed7eda0f7c228bbb76d1fe83907ade36e219b9c5e3f21fc770b60a8aad,"That is bad,🙏🙏🙏🙏🙏🙏my prayers are for the people 🙏🙏🙏",Negativo,Tristeza,Social,Situación general,General
+18147597001470722,2026-08-26T16:46:40.000Z,654b3bd509b1609308be34a41289a22870aea0064c97961c22a63eee4096d34c,Eso fue lo que evitó el riñihuazo en Chile en 1960,Positivo,Aprobación,Ninguna,Consejo preventivo,General
+17982216977901173,2026-08-26T16:21:33.000Z,03a5da69038fb17adbd7910227294cc2ca6c92c6a5abd30510627cccb60a579a,😭,REQUIERE_TRADUCCION,Dolor,Ninguna,,General
+18173668828379476,2026-08-26T03:59:07.000Z,6b4216974ba3093687c822b047f8545e97f3e3462f0a6b1d457fae3587871532,Que este País no tiene principios morales ni éticos .,Negativo,Eñño,Político Institucional,Falta de principios,General
+18106536392170654,2026-08-26T02:43:28.000Z,c988ac58b917a9abe9d8e0166db05fac6a2ed2f5998634c2c290b0063634552d,Solo espero que  esta sea mejor o igual.a la anterior por que si no el cine habrá perdido su esencia,Positivo,Esperanza,Político Institucional,Cine local,General
+17934034743364132,2026-08-28T07:03:26.000Z,a8fbd70fd4cce1cb363b972f16f41f86bf685c9b85f6635f424532236a161ac8,Que es guayas?,Neutral,Pregunta,Ninguna,Guayas,General
+18137789509606203,2026-08-19T02:11:35.000Z,c2e5819417a4b67995790c362749181046262918cf25b0367c0e48f35a481d39,Stalin Aldas 🙌,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION,Ninguna,REQUIERE_TRADUCCION,General
+18470211355119989,2026-08-19T01:37:21.000Z,87f6ac0724001d648de4a9573afefa158135e75dbeff6b74fa0307fcbeda1c51,Stalin Aldas,REQUIERE_TRADUCCION,Ninguna,Ninguna,Ninguno,General
+18118517617711352,2026-08-19T00:41:26.000Z,da5cdadd468d12b6841d79e7b27d14f1026f2f2325d620fb1d4d0fcda315f2e6,Stalin Aldas,Neutral,Ninguna,Ninguna,Ninguno,General
+17886268695458181,2026-08-19T00:38:41.000Z,f250c36567fe66870e8a67f9d0c21766077617a00b581f0e9713e38254cbcd17,Stalin Aldas 💪👏,Neutral,Aprobación,Ninguna,Agradecimiento,General
+17956402908000436,2026-08-19T00:36:08.000Z,a9c7fd36dd40555fb1a4ae7d3fac96635f72d66ec77851aac56c41f3d0509e3a,Stalin Aldás,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION,Ninguna,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION
+18180631477415772,2026-08-19T00:33:34.000Z,9b449e1cfd9c7e2f9af57d4230cb683658b3431cbb1e94b6644064c442e7c065,Stalin Aldas estamos contigo 👏,Positivo,Aprobación,Ninguna,Apoio a Aldas,General
+18090434468670616,2026-08-19T00:29:07.000Z,b69c7f0bd6723ca42fbfd7027b0eefeec455a92a6614b49fd3bcd21adecac912,Vamos Stalinnn! 💙,Positivo,Aprobación,Político Institucional,Apoyo político,General
+18010474706953144,2026-08-18T23:50:34.000Z,b8e36824a1a5b61626b119ec509618041db243952494b3764eb089eb03bd6ea7,Stalin Aldas Alcalde ❤️,Positivo,Aprobación,Político Institucional,Alcalde Stalin,General
+18093485762104995,2026-08-18T23:38:58.000Z,37dd6c8c382fc376fc97da51d5990996814e2b3b4f84c24ad645eda455cc5a4f,"Stalin Aldás, su plan de trabajo es increíble!",Positivo,Aprobación,Político Institucional,Plan de trabajo,General
+18129825970647411,2026-08-20T20:15:46.000Z,c342c6803cce68d6b92a6de6772ccd50b470f6b41faeee3dbbb4f740a6670a4d,Jenny Gillin,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION,Ninguna,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION
+18146679808487049,2026-08-20T20:04:14.000Z,b8318232f5dbe95f3676fa573fe337a5c122bcff75f6dd3ba39553bb990391d9,Jenny G 👏,REQUIERE_TRADUCCION,,Ninguna,,
+18078128858689479,2026-08-20T20:03:08.000Z,c398ead60cc848a46a62f088178c182e5bc0b60e7477360dde2fb188e76e3217,Jenny Gillin,REQUIERE_TRADUCCION,,Ninguna,,General
+17943861300319119,2026-08-20T19:53:12.000Z,c2d6c9d4fdd42b4cf52e95d02b205c2fcacd0ae2014b680b155645c2800eb830,Éxitos Jenny Chimborazo Avanza 💙,Positivo,Aprobación,Ninguna,Éxito Jenny,General
+18468338005114897,2026-08-20T19:49:20.000Z,5deeb3794b9bac2b4934f884c9332ae319002f5d5e914d749760967a8a2fa598,Jenny la mejor opción,Positivo,Aprobación,Ninguna,Jenny la mejor,General
+18099822059103654,2026-08-20T19:47:39.000Z,84faac811c21528580fd0928ff2f5c26f1f4866815164fecf5c56741f66912b5,Avanza lista 8 amiga Jenny Guillén,Positivo,Aprobación,Político Institucional,Avance lista,General
+17928520959390293,2026-08-20T05:06:51.000Z,04fec2a3a65fc9c8329bf4398f459e2a90a18612ca94f529bd105b866732eff2,NORMITA GUAMAN Y SANTIAGO MANCHENO ADN 7 💜🇪🇨💜🫂,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION
+17945609712057155,2026-08-20T02:04:48.000Z,b8e36824a1a5b61626b119ec509618041db243952494b3764eb089eb03bd6ea7,Jenny bien representada por las mujeres 💪🏼.,Positivo,Aprobación,Ninguna,Representación Mujer,General
+Y29tbWVudDoxOTY3NzE3NTM3NDM0NTQxXzE4MDU0OTY1MzA0NDI5NzY=,2026-08-25T19:36:23.000Z,cf19554e6fbee5b118bb6179b4d71bbb510060fc2334615e7ffd91b2ef047487,Ya callas calla loca profuga,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION,Ninguna,REQUIERE_TRADUCCION,REQUIERE_TRADUCCION
+Y29tbWVudDoxOTY3NzE3NTM3NDM0NTQxXzEwNjQ5MzQ4OTYxMjM4MTQ=,2026-08-25T15:39:24.000Z,cf19554e6fbee5b118bb6179b4d71bbb510060fc2334615e7ffd91b2ef047487,Este mar...... ya no sabe ni lo q habla,Negativo,Enojo,Ninguna,Calidad del agua,General
+Y29tbWVudDoxOTY3NzE3NTM3NDM0NTQxXzE3OTIxNDI4NDU1NTg0NjU=,2026-08-25T16:20:02.000Z,cf19554e6fbee5b118bb6179b4d71bbb510060fc2334615e7ffd91b2ef047487,Pero a el le gustan las dictaduras no se por que  hace problema,Negativo,Enojo,Político Institucional,Dictaduras,General
+Y29tbWVudDoxOTY3NzE3NTM3NDM0NTQxXzMwMjA1NTI1NjQ4MTUxMzY=,2026-08-26T10:13:50.000Z,cf19554e6fbee5b118bb6179b4d71bbb510060fc2334615e7ffd91b2ef047487,Ratassssssssssssss NO queremossssss  y las ratasss y delincuentes NO  tienen derecho  a nadaaaaaaaaaaa peor a opinar,Negativo,Enojo,Social,Delincuencia urbana,General
+Y29tbWVudDoxOTY3NzE3NTM3NDM0NTQxXzEwODA5NDA1NzgyMDUyNDE=,2026-08-25T17:21:59.000Z,cf19554e6fbee5b118bb6179b4d71bbb510060fc2334615e7ffd91b2ef047487,Pedorro,REQUIERE_TRADUCCION,Ninguna,Ninguna,Ninguno,General
+Y29tbWVudDoxOTY3NzE3NTM3NDM0NTQxXzEzNzg1MDkyMjM3NDc3MzQ=,2026-08-26T11:51:01.000Z,cf19554e6fbee5b118bb6179b4d71bbb510060fc2334615e7ffd91b2ef047487,"Bestia, para ser candidato de PACHACUTIK tienes que tener una adherencia de por lo menos 2 años, entiendes GayScout. Mameluco",Negativo,Enojo,Político Institucional,Pachacutik Candidato,General
+Y29tbWVudDoxOTY3NzE3NTM3NDM0NTQxXzE3NTk2MDkyMzE3NDcwMjI=,2026-08-26T13:38:22.000Z,cf19554e6fbee5b118bb6179b4d71bbb510060fc2334615e7ffd91b2ef047487,Jesus pobrecita cómo se asé la mártir,Negativo,Piedad,Ninguna,Rechazo a un personaje,General
+Y29tbWVudDoxOTY3NzE3NTM3NDM0NTQxXzE0MTY3MTY5MjAzMjE1NTc=,2026-08-25T18:44:07.000Z,cf19554e6fbee5b118bb6179b4d71bbb510060fc2334615e7ffd91b2ef047487,"HABLANDO DE DICTADURA EL CARETUCO...
+EN NICARAGUA NO HAY DICTADURA. 
+EN VENEZUELA NO HAY DICTADURA.
+EN CUBA NO HAY DICTADURA..??
+
+Este corrupto dice que hay elecciones libres en Cuba 🇨🇺. Eso es completamente falso, Y... insiste que por el BLOQUEO  Cuba está en la miseria. Esto defienden los fanáticos de este Ladrón corrupto Rafael Correa.
+
+Y EN ECUADOR SI HAY DICTADURA Y NO HAY DEMOCRACIA JAJAJAJA POBRE PAYASO HDP.",Negativo,Enojo,Político Institucional,Dictadura en Ecuador,General
