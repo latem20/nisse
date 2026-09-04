@@ -1,16 +1,36 @@
-# Entorno virtual
+# --- ENTORNO Y DEPENDENCIAS ---
 venv/
 .venv/
+env/
 
-# Cache de Python
-__pycache__/
-*.py[cod]
-
-# Configuración local y bases de datos
+# --- CREDENCIALES Y CONFIGURACIÓN LOCAL ---
 .env
+.env.local
+
+# --- FUENTES Y LISTAS DE SCRAPING (LOCALES) ---
+fuentes_*.txt
+*.txt
+# Excepción: Si deseas subir un archivo de texto descriptivo en el futuro
+!README.txt
+
+# --- BASES DE DATOS LOCALES ---
 *.db
 *.sqlite
+data/
 
-# Carpetas de IDEs
+# --- ARCHIVOS DE DATOS Y EXPORTACIONES ---
+*.csv
+*.json
+*.zip
+*.log
+
+# --- CACHÉ Y EDITORES DE CÓDIGO ---
+__pycache__/
+*.py[cod]
+*$py.class
 .vscode/
 .idea/
+
+# --- ARCHIVOS DEL SISTEMA OPERATIVO ---
+.DS_Store
+Thumbs.db
